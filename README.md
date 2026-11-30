@@ -17,3 +17,5 @@ Mahasiswa mampu mengevaluasi dan memilih solusi penyimpanan big data yang sesuai
 3. Mahasiswa memahami konsep Map and Reduce.
 
 ---
+## **Untuk Pengguna Windows**
+Bisa menggunakan Url ini : https://github.com/cdarlint/winutils/tree/master/hadoop-3.3.5
