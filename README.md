@@ -19,3 +19,6 @@ Mahasiswa mampu mengevaluasi dan memilih solusi penyimpanan big data yang sesuai
 ---
 ## **Untuk Pengguna Windows**
 Bisa menggunakan Url ini : https://github.com/cdarlint/winutils/tree/master/hadoop-3.3.5
+
+## **Pandun Singkat Praktikum Versi PDF**
+Get her : https://drive.google.com/file/d/1OuVxOjmWbk83octggbRNBb-dGEtUtx9m/view?usp=sharing
